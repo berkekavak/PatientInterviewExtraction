@@ -1,0 +1,368 @@
+{
+  "P001": {
+    "comorbidities": [
+      "psoriasis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P002": {
+    "comorbidities": [],
+    "biologic_contraindication": false
+  },
+  "P003": {
+    "comorbidities": [],
+    "biologic_contraindication": false
+  },
+  "P004": {
+    "comorbidities": [
+      "Hypertension",
+      "High cholesterol",
+      "Depression",
+      "Joint pain"
+    ],
+    "biologic_contraindication": false
+  },
+  "P005": {
+    "comorbidities": [
+      "endometriosis",
+      "migraines",
+      "psoriasis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P006": {
+    "comorbidities": [
+      "depression",
+      "sleep apnea",
+      "short bowel syndrome"
+    ],
+    "biologic_contraindication": false
+  },
+  "P007": {
+    "comorbidities": [
+      "Hypothyroidism",
+      "Fibromyalgia",
+      "Osteoporosis",
+      "Vitamin D deficiency"
+    ],
+    "biologic_contraindication": false
+  },
+  "P008": {
+    "comorbidities": [
+      "ADHD",
+      "Anxiety",
+      "Kidney stones"
+    ],
+    "biologic_contraindication": false
+  },
+  "P009": {
+    "comorbidities": [
+      "asthma",
+      "rheumatoid arthritis",
+      "anxiety",
+      "irritable bowel syndrome"
+    ],
+    "biologic_contraindication": false
+  },
+  "P010": {
+    "comorbidities": [
+      "Type 2 diabetes",
+      "Enteropathic arthritis",
+      "Shingles"
+    ],
+    "biologic_contraindication": false
+  },
+  "P011": {
+    "comorbidities": [
+      "PCOS",
+      "Anxiety",
+      "PTSD"
+    ],
+    "biologic_contraindication": false
+  },
+  "P012": {
+    "comorbidities": [
+      "heart disease",
+      "high blood pressure"
+    ],
+    "biologic_contraindication": true
+  },
+  "P013": {
+    "comorbidities": [
+      "Lupus"
+    ],
+    "biologic_contraindication": false
+  },
+  "P014": {
+    "comorbidities": [
+      "psoriasis",
+      "depression",
+      "psoriatic arthritis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P015": {
+    "comorbidities": [
+      "Chronic migraine syndrome",
+      "Fibromyalgia",
+      "Arthritis",
+      "Anemia"
+    ],
+    "biologic_contraindication": false
+  },
+  "P016": {
+    "comorbidities": [
+      "chronic back pain",
+      "alcohol misuse"
+    ],
+    "biologic_contraindication": false
+  },
+  "P017": {
+    "comorbidities": [
+      "ADHD",
+      "Anxiety"
+    ],
+    "biologic_contraindication": false
+  },
+  "P018": {
+    "comorbidities": [
+      "Type 2 diabetes",
+      "Myocardial infarction",
+      "Hypertension",
+      "Hypercholesterolemia"
+    ],
+    "biologic_contraindication": false
+  },
+  "P019": {
+    "comorbidities": [
+      "Generalized anxiety disorder"
+    ],
+    "biologic_contraindication": false
+  },
+  "P020": {
+    "comorbidities": [
+      "hypertension"
+    ],
+    "biologic_contraindication": false
+  },
+  "P021": {
+    "comorbidities": [
+      "endometriosis",
+      "chronic fatigue syndrome"
+    ],
+    "biologic_contraindication": false
+  },
+  "P022": {
+    "comorbidities": [
+      "diabetes",
+      "osteoporosis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P023": {
+    "comorbidities": [
+      "PCOS",
+      "Depression"
+    ],
+    "biologic_contraindication": false
+  },
+  "P024": {
+    "comorbidities": [
+      "Pre-diabetes",
+      "Sleep apnea"
+    ],
+    "biologic_contraindication": false
+  },
+  "P025": {
+    "comorbidities": [
+      "Anxiety",
+      "Eating disorder"
+    ],
+    "biologic_contraindication": false
+  },
+  "P026": {
+    "comorbidities": [
+      "Barrett's esophagus",
+      "Chronic back pain"
+    ],
+    "biologic_contraindication": false
+  },
+  "P027": {
+    "comorbidities": [
+      "Bipolar disorder",
+      "Rheumatoid arthritis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P028": {
+    "comorbidities": [
+      "chronic kidney disease",
+      "back pain"
+    ],
+    "biologic_contraindication": true
+  },
+  "P029": {
+    "comorbidities": [
+      "thyroid disease",
+      "migraines"
+    ],
+    "biologic_contraindication": false
+  },
+  "P030": {
+    "comorbidities": [
+      "Depression",
+      "ADHD",
+      "Anemia"
+    ],
+    "biologic_contraindication": false
+  },
+  "P031": {
+    "comorbidities": [
+      "fibromyalgia",
+      "breast cancer",
+      "depression"
+    ],
+    "biologic_contraindication": true
+  },
+  "P032": {
+    "comorbidities": [
+      "diabetes",
+      "heart disease",
+      "arthritis",
+      "depression"
+    ],
+    "biologic_contraindication": false
+  },
+  "P033": {
+    "comorbidities": [
+      "Eczema",
+      "Bipolar II disorder",
+      "Depression"
+    ],
+    "biologic_contraindication": false
+  },
+  "P034": {
+    "comorbidities": [
+      "COPD",
+      "Peripheral neuropathy",
+      "Hypertension",
+      "Pre-diabetes"
+    ],
+    "biologic_contraindication": false
+  },
+  "P035": {
+    "comorbidities": [
+      "Primary sclerosing cholangitis",
+      "Autoimmune hepatitis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P036": {
+    "comorbidities": [
+      "Psoriasis",
+      "Psoriatic arthritis",
+      "Depression"
+    ],
+    "biologic_contraindication": false
+  },
+  "P037": {
+    "comorbidities": [
+      "anxiety",
+      "lupus"
+    ],
+    "biologic_contraindication": false
+  },
+  "P038": {
+    "comorbidities": [
+      "ankylosing spondylitis",
+      "chronic kidney disease"
+    ],
+    "biologic_contraindication": true
+  },
+  "P039": {
+    "comorbidities": [
+      "rheumatoid arthritis",
+      "fibromyalgia"
+    ],
+    "biologic_contraindication": false
+  },
+  "P040": {
+    "comorbidities": [
+      "Type 2 diabetes",
+      "Hypertension",
+      "Osteoporosis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P041": {
+    "comorbidities": [
+      "endometriosis",
+      "migraines"
+    ],
+    "biologic_contraindication": false
+  },
+  "P042": {
+    "comorbidities": [
+      "psoriatic arthritis",
+      "depression"
+    ],
+    "biologic_contraindication": false
+  },
+  "P043": {
+    "comorbidities": [
+      "Hashimoto's thyroiditis",
+      "Osteoarthritis"
+    ],
+    "biologic_contraindication": false
+  },
+  "P044": {
+    "comorbidities": [
+      "ADHD",
+      "Anxiety"
+    ],
+    "biologic_contraindication": false
+  },
+  "P045": {
+    "comorbidities": [
+      "PCOS",
+      "Insulin resistance"
+    ],
+    "biologic_contraindication": false
+  },
+  "P046": {
+    "comorbidities": [
+      "Prediabetes",
+      "Chronic back pain"
+    ],
+    "biologic_contraindication": false
+  },
+  "P047": {
+    "comorbidities": [
+      "Hypothyroidism",
+      "Depression",
+      "Obesity"
+    ],
+    "biologic_contraindication": false
+  },
+  "P048": {
+    "comorbidities": [
+      "diabetes",
+      "heart disease"
+    ],
+    "biologic_contraindication": false
+  },
+  "P049": {
+    "comorbidities": [
+      "Eating disorder",
+      "Anxiety"
+    ],
+    "biologic_contraindication": false
+  },
+  "P050": {
+    "comorbidities": [
+      "COPD",
+      "arthritis"
+    ],
+    "biologic_contraindication": true
+  }
+}

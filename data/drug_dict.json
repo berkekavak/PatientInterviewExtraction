@@ -1,0 +1,76 @@
+{
+  "mesalamine": {
+    "class": "aminosalicylate",
+    "aliases": ["mesalamine", "mesalazine", "asacol", "pentasa", "lialda", "apriso"]
+  },
+  "sulfasalazine": {
+    "class": "aminosalicylate",
+    "aliases": ["sulfasalazine", "azulfidine"]
+  },
+  "prednisone": {
+    "class": "corticosteroid",
+    "aliases": ["prednisone", "prednisolone"]
+  },
+  "budesonide": {
+    "class": "corticosteroid",
+    "aliases": ["budesonide", "entocort", "uceris"]
+  },
+  "azathioprine": {
+    "class": "immunomodulator",
+    "aliases": ["azathioprine", "imuran", "azasan"]
+  },
+  "mercaptopurine": {
+    "class": "immunomodulator",
+    "aliases": ["mercaptopurine", "6-mercaptopurine", "6-mp", "purinethol"]
+  },
+  "methotrexate": {
+    "class": "immunomodulator",
+    "aliases": ["methotrexate", "mtx", "trexall"]
+  },
+  "adalimumab": {
+    "class": "biologic",
+    "mechanism": "anti-TNF",
+    "aliases": ["adalimumab", "humira", "amjevita", "hyrimoz"]
+  },
+  "infliximab": {
+    "class": "biologic",
+    "mechanism": "anti-TNF",
+    "aliases": ["infliximab", "remicade", "inflectra", "renflexis"]
+  },
+  "certolizumab": {
+    "class": "biologic",
+    "mechanism": "anti-TNF",
+    "aliases": ["certolizumab", "cimzia"]
+  },
+  "vedolizumab": {
+    "class": "biologic",
+    "mechanism": "anti-integrin",
+    "aliases": ["vedolizumab", "entyvio"]
+  },
+  "ustekinumab": {
+    "class": "biologic",
+    "mechanism": "anti-IL-12/23",
+    "aliases": ["ustekinumab", "stelara"]
+  },
+  "risankizumab": {
+    "class": "biologic",
+    "mechanism": "anti-IL-23",
+    "aliases": ["risankizumab", "skyrizi"]
+  },
+  "upadacitinib": {
+    "class": "jak_inhibitor",
+    "aliases": ["upadacitinib", "rinvoq"]
+  },
+  "tofacitinib": {
+    "class": "jak_inhibitor",
+    "aliases": ["tofacitinib", "xeljanz"]
+  },
+  "metronidazole": {
+    "class": "other",
+    "aliases": ["metronidazole", "flagyl"]
+  },
+  "ciprofloxacin": {
+    "class": "other",
+    "aliases": ["ciprofloxacin", "cipro"]
+  }
+}

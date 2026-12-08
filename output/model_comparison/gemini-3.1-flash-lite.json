@@ -1,0 +1,3382 @@
+[
+  {
+    "patient_id": "P001",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes her full history from initial symptoms to current management with Humira and ongoing monitoring.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "I've been on Humira for five years now, self-injecting every two weeks.",
+    "biologic_barrier": "insurance_access",
+    "biologic_barrier_detail": "my insurance initially denied coverage. It took three appeals and four months of back and forth before they approved it.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "there wasn't much improvement",
+        "evidence": "We started with mesalamine, 4 grams daily. I was hopeful, but after three months, there wasn't much improvement.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "I developed severe nausea and my liver enzymes went up",
+        "evidence": "Then we tried azathioprine, which actually made me feel worse. I developed severe nausea and my liver enzymes went up.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "I've been on Humira for five years now, self-injecting every two weeks.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "She explained that Humira or Remicade could be game-changers for someone with moderate to severe Crohn's like mine.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "primary care doctor",
+      "gastroenterologist"
+    ],
+    "referral_field": "extracted",
+    "age": 34,
+    "occupation": "marketing manager",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P002",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his diagnosis, treatment history, current financial barriers to biologics, and ongoing management plan with his gastroenterologist.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Dr. Patel wanted to start me on a biologic, specifically Stelara, but my insurance classified it as tier 4",
+    "biologic_barrier": "insurance_access",
+    "biologic_barrier_detail": "my insurance classified it as tier 4, meaning I'd have to pay $800 per month even with coverage. I'm a high school teacher, that's not feasible.",
+    "treatments": [
+      {
+        "raw_mention": "metformin",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "We adjusted my metformin dose, tried different timing with meals, but nothing helped.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": "wreaked havoc on my blood sugar control",
+        "evidence": "Started on prednisone for immediate relief, which wreaked havoc on my blood sugar control.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Then tried mesalamine, no improvement.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "my liver wasn't happy",
+        "evidence": "Moved to methotrexate, but my liver wasn't happy",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Dr. Patel wanted to start me on a biologic, specifically Stelara, but my insurance classified it as tier 4",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "budesonide",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Meanwhile, I'm on budesonide, which helps somewhat but isn't a long-term solution.",
+        "canonical": "budesonide",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "iron supplements",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "I'm on iron supplements, which ironically cause more GI upset.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [
+      "endocrinologist",
+      "gastroenterologist"
+    ],
+    "referral_field": "extracted",
+    "age": 42,
+    "occupation": "high school teacher",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P003",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis at 16 to her current status at 28, including current treatments and life circumstances.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Currently on Stelara every 8 weeks.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "started with sulfasalazine, then mesalamine, then 6-MP, then methotrexate. Nothing really worked well.",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "started with sulfasalazine, then mesalamine, then 6-MP, then methotrexate. Nothing really worked well.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "6-MP",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "started with sulfasalazine, then mesalamine, then 6-MP, then methotrexate. Nothing really worked well.",
+        "canonical": "mercaptopurine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "started with sulfasalazine, then mesalamine, then 6-MP, then methotrexate. Nothing really worked well.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "developed antibodies and it stopped working",
+        "evidence": "Finally started Remicade infusions at 19. Life-changing at first, but after three years, developed antibodies and it stopped working.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ineffective",
+        "reason_stopped": "lost effectiveness",
+        "evidence": "Switched to Humira, worked for about two years, then lost effectiveness.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Currently on Stelara every 8 weeks.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "steroid",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Also developed osteopenia from years of steroid use.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "calcium",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Taking calcium and doing weight-bearing exercises.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 28,
+    "occupation": "remote work",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P004",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The patient ends the interview discussing his ongoing struggles with work, finances, and health, stating 'This is all I know' and 'That keeps me up at night' without a clear resolution or next step.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Now he wants me on a biologic, recommended Entyvio. The problem is I'm self-employed, my insurance is catastrophic coverage only. The medication would cost me $5,000 per infusion, every 8 weeks. That's impossible.",
+    "biologic_barrier": "cost",
+    "biologic_barrier_detail": "The medication would cost me $5,000 per infusion, every 8 weeks. That's impossible.",
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "effective",
+        "reason_stopped": null,
+        "evidence": "Started me on prednisone immediately, which helped",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "minimal improvement",
+        "evidence": "Tried mesalamine next, minimal improvement.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "gave me terrible headaches",
+        "evidence": "Then sulfasalazine, which gave me terrible headaches.",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Now he wants me on a biologic, recommended Entyvio.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "budesonide",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "I've been trying to manage with diet changes and budesonide",
+        "canonical": "budesonide",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "tramadol",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Taking tramadol occasionally, but worried about dependency.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [
+      "Emergency room",
+      "GI specialist"
+    ],
+    "referral_field": "extracted",
+    "age": 55,
+    "occupation": "construction business owner",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P005",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes her full history from diagnosis to current management and future concerns.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Switched to Humira for the convenience of home injections. ... Been stable on Humira for two years now",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started with conventional therapy - mesalamine and brief prednisone. Helped initially, but symptoms returned within months.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started with conventional therapy - mesalamine and brief prednisone. Helped initially, but symptoms returned within months.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Developed pancreatitis",
+        "evidence": "Tried immunomodulators next, azathioprine specifically. Developed pancreatitis, a rare but serious side effect, spent a week in the hospital.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "the infusion center was an hour away, and taking that much time off work every 8 weeks was difficult",
+        "evidence": "Started Remicade, but the infusion center was an hour away, and taking that much time off work every 8 weeks was difficult.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Switched to Humira for the convenience of home injections. ... Been stable on Humira for two years now",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "GI doctor"
+    ],
+    "referral_field": "extracted",
+    "age": 31,
+    "occupation": null,
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P006",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of his diagnosis, treatments, current status, and future considerations, concluding with his current outlook.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Finally got Stelara approved, been on it for two years.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "developed lung problems, possibly drug-related",
+        "evidence": "Post-surgery, started on methotrexate, helped for a while but developed lung problems, possibly drug-related.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ineffective",
+        "reason_stopped": "stopped working",
+        "evidence": "Switched to Humira, miraculous for three years, then stopped working.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Developed antibodies",
+        "evidence": "tried Remicade. Developed antibodies within six months.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Finally got Stelara approved, been on it for two years.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "B12 injections",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "B12 injections monthly",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "vitamin D supplements",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "vitamin D supplements",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "iron infusions",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "iron infusions periodically",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "antidepressants",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Therapy helps, on antidepressants too.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Dr. Anderson, my GI, is pushing for combo therapy - adding methotrexate back at lower dose with Stelara.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 38,
+    "occupation": "IT",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P007",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of her diagnosis, treatments, current status, and future plans, ending with a reflection on her ongoing management.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started Entyvio as insurance covered it better than others.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Tapered off after three months.",
+        "evidence": "Prednisone gave me moon face, insomnia, mood swings - my teenage kids didn't recognize me.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "ineffective",
+        "reason_stopped": "wasn't holding things",
+        "evidence": "Azathioprine alone wasn't holding things.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started Entyvio as insurance covered it better than others. Infusion every 8 weeks isn't terrible... Been stable-ish for 18 months.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "immunomodulator",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next appointment discussing adding immunomodulator to Entyvio.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 45,
+    "occupation": "teacher",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P008",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis at 21 to current status at 29, including current treatments and future considerations.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Been on Humira four years now.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Prednisone made my ADHD medication less effective, couldn't focus on finals.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started on prednisone and mesalamine.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ineffective",
+        "reason_stopped": "After a year, wasn't enough.",
+        "evidence": "Started methotrexate, helped but the weekly injections made me so nauseous. Switched to pills, better tolerated. After a year, wasn't enough.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "6-MP",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "developed pancreatitis",
+        "evidence": "Tried 6-MP next, developed pancreatitis.",
+        "canonical": "mercaptopurine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "lost effectiveness",
+        "evidence": "Worked for two years, then lost effectiveness.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Been on Humira four years now. Starting to notice decreased effectiveness.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor mentioned Stelara or Entyvio as next options.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor mentioned Stelara or Entyvio as next options.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "University health center",
+      "ER",
+      "Emergency colonoscopy"
+    ],
+    "referral_field": "extracted",
+    "age": 29,
+    "occupation": "remote tech job",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P009",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of her diagnosis, treatment progression, current status, and future considerations.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started Entyvio infusions.",
+    "biologic_barrier": "patient_fear",
+    "biologic_barrier_detail": "Needle phobia since childhood. The thought of regular injections paralyzed me.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started conservatively with mesalamine. Minimal improvement.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "The mood swings were horrible.",
+        "evidence": "Added prednisone for flare control. The mood swings were horrible. Snapped at colleagues, cried in bathroom. Not sustainable in high-pressure job.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "liver enzymes spiked",
+        "evidence": "Moved to azathioprine. Three months in, liver enzymes spiked. Had to stop.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "SCD diet",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Tried dietary modifications instead - SCD diet, supplements, acupuncture. Marginal improvement but not enough.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "supplements",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Tried dietary modifications instead - SCD diet, supplements, acupuncture. Marginal improvement but not enough.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "acupuncture",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Tried dietary modifications instead - SCD diet, supplements, acupuncture. Marginal improvement but not enough.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "ineffective",
+        "reason_stopped": "losing effectiveness",
+        "evidence": "Worked well for a year, then started developing joint pain... Entyvio losing effectiveness.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Added methotrexate for RA, which ironically might help Crohn's too. Side effects are rough - hair thinning, mouth sores, constant nausea. But the joint pain is manageable now.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Looking into Stelara as next option.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 36,
+    "occupation": "finance",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P010",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes a long history of treatments, current status on Humira, and future planning for Stelara, concluding with his personal motivations for continuing treatment.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Finally approved for Humira. ... Been on Humira two years.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": "Prednisone sent blood sugars through roof.",
+        "evidence": "Prednisone sent blood sugars through roof. ... Tapered prednisone after two months.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "effective",
+        "reason_stopped": null,
+        "evidence": "Azathioprine and mesalamine maintained remission for about a year.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "wasn't really helping",
+        "evidence": "Stopped mesalamine, wasn't really helping.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ineffective",
+        "reason_stopped": "Crohn's flared",
+        "evidence": "Started methotrexate for both conditions. Helped joints but Crohn's flared.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Been on Humira two years. Life is manageable.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next step might be Stelara if Humira fails. Doctor already preparing me.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "Primary care",
+      "gastroenterologist",
+      "Rheumatologist"
+    ],
+    "referral_field": "extracted",
+    "age": 48,
+    "occupation": "middle management",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P011",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis to current management and future outlook.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Switched to Humira. The every-two-week injection is manageable.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Tapered off prednisone",
+        "evidence": "Prednisone made me gain 40 pounds in two months.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "major flare",
+        "evidence": "Lasted six months before major flare.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ineffective",
+        "reason_stopped": "massive flare",
+        "evidence": "First job was disaster. Stress triggered massive flare. Ended up needing surgery for abscess.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "developed antibodies",
+        "evidence": "But after 18 months, developed antibodies.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Switched to Humira. The every-two-week injection is manageable.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "family doctor",
+      "GI specialist"
+    ],
+    "referral_field": "extracted",
+    "age": 26,
+    "occupation": "graphic design",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P012",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his current treatment, his ongoing monitoring, and his outlook on the future, concluding with his current reality.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Finally agreed to try Entyvio. ... Started infusions six months ago.",
+    "biologic_barrier": "patient_fear",
+    "biologic_barrier_detail": "Already take so many medications for heart. Adding immunosuppressant seemed risky.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Mesalamine alone wasn't enough.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "effective",
+        "reason_stopped": "cardiologist worried about heart",
+        "evidence": "Prednisone helped but cardiologist worried about heart. Tapered quickly.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Terrible headaches",
+        "evidence": "Tried sulfasalazine next. Terrible headaches, had to stop.",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "anti-TNF",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "They wanted me to try anti-TNF first. Doctor argued those risky with heart condition.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Finally agreed to try Entyvio. ... Started infusions six months ago. Improvement is slow but noticeable.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 52,
+    "occupation": "hardware store",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P013",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis to current management and future outlook, with no indication of being cut off.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Switched from Remicade to Humira, helps both theoretically.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "limited help",
+        "evidence": "Mesalamine first, limited help.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "developed drug-induced hepatitis",
+        "evidence": "Added azathioprine, developed drug-induced hepatitis.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "effective",
+        "reason_stopped": "started developing joint pain, rashes, fatigue beyond Crohn's",
+        "evidence": "Started Remicade at 26. Worked beautifully for three years.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Switched from Remicade to Humira, helps both theoretically.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "hydroxychloroquine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Added hydroxychloroquine for lupus.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Methotrexate",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Methotrexate for good measure.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "colonoscopy",
+      "Rheumatologist"
+    ],
+    "referral_field": "extracted",
+    "age": 33,
+    "occupation": "marketing",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P014",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his current status, ongoing treatments, and future plans for his condition, concluding with his motivation to keep fighting.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Switched to biologic that could treat both conditions. Started Stelara.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "antispasmodics",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "First GI saw said IBS, gave me antispasmodics. Useless.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Already on methotrexate for psoriasis, doctor hoped would help Crohn's too. Didn't.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "allergic reaction. Hives everywhere.",
+        "evidence": "Added sulfasalazine, allergic reaction. Hives everywhere.",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Stelara helping both conditions somewhat. Not perfect but improvement.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "antidepressants",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started antidepressants, therapy. Slowly helping.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [
+      "GI",
+      "second opinion"
+    ],
+    "referral_field": "extracted",
+    "age": 41,
+    "occupation": "electrician",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P015",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of her Crohn's disease, including past and current treatments, and discusses future plans for combination therapy.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": null,
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "fiber supplements",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "When I finally saw a doctor, she said IBS and gave me fiber supplements. Made everything worse.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "effective",
+        "reason_stopped": "side effects",
+        "evidence": "Started on prednisone and mesalamine right away. The prednisone was horrible - gained 30 pounds, couldn't sleep, mood swings that scared me. But it did calm the inflammation.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "flaring",
+        "evidence": "Tried to maintain on just mesalamine but within three months I was flaring again.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "developed severe joint pain",
+        "evidence": "Added azathioprine. Worked for about a year until I developed severe joint pain.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "stopped working",
+        "evidence": "Remicade worked wonderfully for about four years... Then during my second pregnancy, it stopped working.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ineffective",
+        "reason_stopped": "failed",
+        "evidence": "Humira worked for three years... When Humira failed, tried Cimzia.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Cimzia",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "When Humira failed, tried Cimzia. Insurance denied it three times.",
+        "canonical": "certolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Finally got approved for Stelara. Been on it two years. It's okay, not great.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor mentioned combination therapy next - adding methotrexate to Stelara.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "doctor",
+      "GI doctor"
+    ],
+    "referral_field": "extracted",
+    "age": 37,
+    "occupation": "teacher",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P016",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his diagnosis, treatment history, current insurance barriers, and his ongoing struggle with symptoms and work, concluding with his current contemplation of biologics.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Now they want to put me on these injection things. Biologics. The cost is insane. Insurance through the union is usually good but they're fighting coverage.",
+    "biologic_barrier": "insurance_access",
+    "biologic_barrier_detail": "Insurance through the union is usually good but they're fighting coverage. Something about needing to fail more medications first.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "Didn't do much",
+        "evidence": "Started with something called mesalamine. Didn't do much.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "made me crazy. I mean, seriously aggressive. Almost got into a fight at work.",
+        "evidence": "Then prednisone which helped with the gut but made me crazy. I mean, seriously aggressive. Almost got into a fight at work. Had to get off that stuff.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Now they want to put me on these injection things. Biologics.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 44,
+    "occupation": "Construction foreman",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P017",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes her diagnosis, current medications, and future plans for her next appointment.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "She mentioned biologics but said we should try other things first.",
+    "biologic_barrier": "doctor_choice",
+    "biologic_barrier_detail": "She mentioned biologics but said we should try other things first.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started me on mesalamine. Seemed to help at first? Hard to tell because my symptoms are all over the place.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "So now I'm on azathioprine.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "She mentioned biologics but said we should try other things first.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 29,
+    "occupation": "tech company",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P018",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his diagnosis, treatment history, current hesitations, and plans for his next appointment.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "GI doctor wants to try biologics but I'm hesitant.",
+    "biologic_barrier": "other",
+    "biologic_barrier_detail": "Already on so many meds. Blood thinners, diabetes meds, cholesterol, blood pressure. Adding immunosuppressants seems risky. What if I get sick? I help watch my grandkids twice a week. They're walking petri dishes. ... the cost alone is staggering. We're on Medicare. Coverage is complicated. Donut hole, prior authorizations.",
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": "Blood sugars went crazy, had to increase insulin. Cardiologist wasn't happy about steroids either.",
+        "evidence": "Started me on prednisone first. Blood sugars went crazy, had to increase insulin.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "Didn't do much.",
+        "evidence": "Tried mesalamine after tapering prednisone. Didn't do much.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "budesonide",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now on something called budesonide. It's okay, not great.",
+        "canonical": "budesonide",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "GI doctor wants to try biologics but I'm hesitant.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 58,
+    "occupation": null,
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P019",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes her diagnosis, current treatment, and ongoing struggles with work, relationships, and mental health, concluding with her current outlook.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started Humira right away, skipping the traditional steps.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started Humira right away, skipping the traditional steps. ... Humira working okay. Not perfect but better than before.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "immunomodulator",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor says might need to add immunomodulator.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "low-FODMAP plan",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Nutritionist gave me low-FODMAP plan. Helps but so restrictive.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [
+      "Family friend who's a GI"
+    ],
+    "referral_field": "extracted",
+    "age": 24,
+    "occupation": "marketing firm",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P020",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of his diagnosis, treatment progression, current status, and future plans, concluding with a reflection on his ongoing struggle.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Been on Humira three years now.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "made me rage",
+        "evidence": "Prednisone made me rage. Almost lost my job from snapping at supervisor. Got off that quick.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "didn't do much alone",
+        "evidence": "Mesalamine didn't do much alone.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "gave me killer headaches",
+        "evidence": "Tried sulfasalazine, gave me killer headaches.",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "made me so nauseous I couldn't work",
+        "evidence": "Then methotrexate, made me so nauseous I couldn't work.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "stopped working completely",
+        "evidence": "Worked great for about two years, then effectiveness dropped. Increased frequency to every six weeks, helped for a while. Then stopped working completely.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Been on Humira three years now. Starting to notice it's not working as well.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doc mentioned Stelara next. Another fight with insurance coming.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 46,
+    "occupation": "construction worker",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P021",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of her diagnosis, treatment progression, current status, and future considerations, concluding with her current perspective on her condition.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Been on it eighteen months. It's okay. Not great, just okay.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started standard protocol - mesalamine, then added azathioprine. Minimal improvement.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started standard protocol - mesalamine, then added azathioprine. Minimal improvement.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "allergic reaction during infusion",
+        "evidence": "Worked for a year then allergic reaction during infusion.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ineffective",
+        "reason_stopped": "effectiveness limited",
+        "evidence": "Switched to Humira. Self-injection more convenient but effectiveness limited. Maybe 50% better.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Hair started falling out",
+        "evidence": "Added methotrexate. Hair started falling out.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Been on it eighteen months. It's okay.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara plus methotrexate",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor discussing combination therapy - Stelara plus methotrexate plus who knows what else.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary_token"
+      }
+    ],
+    "referral_steps": [
+      "First GI",
+      "Second GI",
+      "Third GI"
+    ],
+    "referral_field": "extracted",
+    "age": 31,
+    "occupation": "Lawyer",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P022",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis to current treatment status and future considerations, concluding with a reflection on his current life situation.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Switched to Humira. The every two week injection manageable but not as effective as Remicade was.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "IV steroids",
+        "outcome": "effective",
+        "reason_stopped": null,
+        "evidence": "Started IV steroids immediately.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": "Developed steroid-induced diabetes.",
+        "evidence": "High-dose prednisone for two months. Developed steroid-induced diabetes.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "ineffective",
+        "reason_stopped": "Helped minimally.",
+        "evidence": "Tapered prednisone, started azathioprine. Helped minimally.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "developed antibodies",
+        "evidence": "Remicade worked initially... But after year, developed antibodies. Stopped working.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Switched to Humira. The every two week injection manageable but not as effective as Remicade was.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Doctor added methotrexate... But combination helping more than Humira alone.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "calcium",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now on calcium, vitamin D, bisphosphonates.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "vitamin D",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now on calcium, vitamin D, bisphosphonates.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "bisphosphonates",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now on calcium, vitamin D, bisphosphonates.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next step if Humira/methotrexate combo fails is Stelara or Entyvio.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next step if Humira/methotrexate combo fails is Stelara or Entyvio.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 35,
+    "occupation": "Software engineer",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P023",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes her full history from symptom onset to current status, including current treatment and future outlook.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Finally approved for Humira.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "fiber supplements",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Gave me fiber supplements, made worse.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started mesalamine. Minimal help.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Added prednisone for flare. Gained all weight back plus more.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Developed pancreatitis",
+        "evidence": "Tried azathioprine. Developed pancreatitis. Week in hospital.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Nausea unbearable",
+        "evidence": "Tried methotrexate. Nausea unbearable. Couldn't teach, missed too many days.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Humira helping some. Maybe 40% better.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "Campus health",
+      "Primary doctor",
+      "GI"
+    ],
+    "referral_field": "extracted",
+    "age": 27,
+    "occupation": "teacher",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P024",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his current situation, his treatment history, his insurance barriers, and his plan for the next doctor appointment.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Doctor wants to try biologics but insurance saying need to fail more drugs first.",
+    "biologic_barrier": "insurance_access",
+    "biologic_barrier_detail": "insurance saying need to fail more drugs first",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Mesalamine alone not enough.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "blood sugar went crazy",
+        "evidence": "Prednisone helped but blood sugar went crazy. Pre-diabetic to almost diabetic overnight. Endocrinologist not happy. Tapered off quick.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Currently trying sulfasalazine. Headaches terrible but pushing through.",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor wants to try biologics but insurance saying need to fail more drugs first.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 40,
+    "occupation": "plumber",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P025",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive account of her diagnosis, treatment history, current status, and emotional state, concluding with reflections on her future.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started Humira two months ago.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "mood swings",
+        "evidence": "Prednisone caused mood swings. With anxiety already bad, was unbearable. Tapered quickly.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Mesalamine helped little.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "GI wanted to start methotrexate. Scared of side effects. Negotiated trying diet changes first.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ineffective",
+        "reason_stopped": "not enough",
+        "evidence": "Finally started methotrexate. Nausea terrible. Lost more weight... Methotrexate not enough.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started Humira two months ago. Too early to tell if working.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "ER",
+      "GI consult"
+    ],
+    "referral_field": "extracted",
+    "age": 22,
+    "occupation": null,
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P026",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The patient is currently in a state of uncertainty regarding his treatment plan, expressing deep anxiety about the future, potential surgery, and financial stability, ending with 'Story of American healthcare. Rich get treatment, rest of us fight insurance. Bitter? Yes. But earned it.'",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Finally went on Remicade three years ago.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started on mesalamine for Crohn's, PPIs for Barrett's. Minimal improvement.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "PPIs",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started on mesalamine for Crohn's, PPIs for Barrett's.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Added prednisone for bad flares. Used it four times now. Each time harder to taper.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "elevated liver enzymes",
+        "evidence": "Tried azathioprine, elevated liver enzymes. Stopped.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "made me feel drunk all the time",
+        "evidence": "Methotrexate next, made me feel drunk all the time. Couldn't work safely.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Finally went on Remicade three years ago. ... Now failing again.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor wants to switch to Humira but I'm running out of options.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 50,
+    "occupation": "construction worker",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P027",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The patient ends the narrative with uncertainty about future treatment paths and existential doubt: 'No good options. Just degrees of bad. Choose your struggle. For now, choosing medication roulette over surgery. Ask me tomorrow, might be different.'",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": null,
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "joints started swelling",
+        "evidence": "Worked for about eighteen months. Then joints started swelling.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Switched from Remicade to Humira, supposed to help both conditions. Does neither well.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Hair falling out in clumps",
+        "evidence": "Added methotrexate. Hair falling out in clumps.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Bipolar meds weight gain plus prednisone for flares equals 60 pound gain.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next step discussing Stelara.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "Psychiatrist",
+      "GI",
+      "Rheumatologist"
+    ],
+    "referral_field": "extracted",
+    "age": 32,
+    "occupation": "graphic designer",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P028",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of his diagnosis, treatment path, current struggles, and future outlook, concluding with his current mindset.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started three months ago. Too early to tell if working.",
+    "biologic_barrier": "insurance_access",
+    "biologic_barrier_detail": "Insurance denied three times. Said not proven safe with kidney disease.",
+    "treatments": [
+      {
+        "raw_mention": "NSAIDs",
+        "outcome": "ineffective",
+        "reason_stopped": "destroying kidneys",
+        "evidence": "dealing with chronic kidney disease from years of using NSAIDs for back pain before diagnosis. Didn't know they were destroying kidneys.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "kidney function started declining",
+        "evidence": "Started conservatively with mesalamine. Helped initially. Then kidney function started declining. Nephrologist said stop immediately.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "dietary management",
+        "outcome": "ineffective",
+        "reason_stopped": "not enough",
+        "evidence": "Tried dietary management. Some improvement but not enough.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "budesonide",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started budesonide. Fewer systemic effects, easier on kidneys. Helps somewhat but not long-term solution.",
+        "canonical": "budesonide",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started three months ago. Too early to tell if working.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 43,
+    "occupation": "accountant",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P029",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of her Crohn's disease, current treatment status, and future plans for combo therapy, concluding with a reflection on her current reality.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Currently on Stelara.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Mesalamine first, minimal help.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Prednisone for flares, gained 50 pounds.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Azathioprine",
+        "outcome": "ineffective",
+        "reason_stopped": "stopped working",
+        "evidence": "Azathioprine next. Worked for about two years... Then stopped working.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Hair loss",
+        "evidence": "Methotrexate added. Hair loss devastating.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "failed",
+        "evidence": "Humira next after Remicade failed.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Humira next after Remicade failed. Self-injection easier to hide. But less effective. Maybe 60% improvement.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Synthroid",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Synthroid daily.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Currently on Stelara.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "GI"
+    ],
+    "referral_field": "extracted",
+    "age": 38,
+    "occupation": "lawyer",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P030",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes their current state, treatment history, and future plans for upcoming appointments, concluding with a reflection on their current survival strategy.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": null,
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started high-dose prednisone. Went from fit to bloated overnight.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Tried working through it. Mesalamine, azathioprine, kept pushing. But body couldn't keep up.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Tried working through it. Mesalamine, azathioprine, kept pushing. But body couldn't keep up.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started Humira six months ago. Helps some. Maybe 40% better.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next appointment discussing Stelara or Entyvio.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next appointment discussing Stelara or Entyvio.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 29,
+    "occupation": "tech startup founder",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P031",
+    "journey_status": "complete",
+    "journey_evidence": "The patient concludes by reflecting on her current state and future outlook, stating 'That's all I can manage. Has to be enough.'",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": null,
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Mesalamine",
+        "outcome": "effective",
+        "reason_stopped": null,
+        "evidence": "Mesalamine, prednisone for flares. Managed okay for few years.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "effective",
+        "reason_stopped": null,
+        "evidence": "Mesalamine, prednisone for flares. Managed okay for few years.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Cymbalta",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Cymbalta for fibro, continuing Crohn's treatment.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "cancer diagnosis",
+        "evidence": "Remicade first. Worked well for three years. Then cancer diagnosis. Had to stop all immunosuppressants for chemo.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started Stelara after cancer treatment. ... Working somewhat. Better than nothing.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 46,
+    "occupation": "teacher",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P032",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his current status, treatment history, insurance barriers, and future outlook, concluding with his commitment to continue for his wife.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "GI doctor wants biologics but insurance says no. Need to fail more drugs first.",
+    "biologic_barrier": "insurance_access",
+    "biologic_barrier_detail": "GI doctor wants biologics but insurance says no. Need to fail more drugs first.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started mesalamine. Nothing.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Blood sugar went insane. Cardiologist had fit.",
+        "evidence": "Added prednisone. Blood sugar went insane. Cardiologist had fit. Stopped that quick.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now trying sulfasalazine. Headaches terrible but what choice?",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "doctor",
+      "GI doctor"
+    ],
+    "referral_field": "extracted",
+    "age": 54,
+    "occupation": "mechanic",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P033",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis at 19 to current status at 26, including current medications, work life, and future considerations.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": null,
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started with mesalamine and prednisone.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "triggered my first hypomanic episode",
+        "evidence": "Prednisone triggered my first hypomanic episode.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ineffective",
+        "reason_stopped": "made me so nauseous",
+        "evidence": "Started methotrexate. Helped Crohn's but made me so nauseous.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ineffective",
+        "reason_stopped": "developed severe eczema",
+        "evidence": "But developed severe eczema. Entire body covered. Dermatologist said might be Humira-induced. But couldn't stop - Crohn's controlled. Chose intestines over skin.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now on Stelara. Helps both conditions somewhat.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "lamotrigine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Current medication regimen: Stelara, lamotrigine, vitamin D, B12, iron, probiotic.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "ketamine therapy",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Looking into ketamine therapy for depression. Some studies show helps with inflammation too. Insurance won't cover. Of course. But might try anyway.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [
+      "health center",
+      "gastroenterologist"
+    ],
+    "referral_field": "extracted",
+    "age": 26,
+    "occupation": null,
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P034",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes his current status, ongoing treatments, and future plans for his care, concluding with a reflection on his outlook.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started Remicade year ago.",
+    "biologic_barrier": "patient_fear",
+    "biologic_barrier_detail": "Scared of immune suppression with lung disease. What if get pneumonia? Could be fatal.",
+    "treatments": [
+      {
+        "raw_mention": "fiber",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Gave me fiber. Made it worse.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Antibiotics",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "New one said diverticulitis. Antibiotics. No improvement.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Mesalamine first. Minimal improvement.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "budesonide",
+        "outcome": "effective",
+        "reason_stopped": "long-term steroids not option at my age with my conditions. Bones already weak.",
+        "evidence": "Added budesonide. Helped temporarily.",
+        "canonical": "budesonide",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Liver didn't like it.",
+        "evidence": "Tried azathioprine. Liver didn't like it. Stopped.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "The fatigue was unbearable.",
+        "evidence": "Methotrexate next. The fatigue was unbearable.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started Remicade year ago. Infusions tough. Whole day lost. But improvement noticeable.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "immunomodulator",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next appointment discussing adding immunomodulator to Remicade.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [
+      "GP",
+      "second doctor",
+      "third doctor"
+    ],
+    "referral_field": "extracted",
+    "age": 61,
+    "occupation": null,
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P035",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis at 16 to current status at 30, including current treatments, social impact, and future outlook.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Entyvio for Crohn's since it's supposedly liver-safe.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started mesalamine and prednisone.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started mesalamine and prednisone.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "effective",
+        "reason_stopped": null,
+        "evidence": "Started Remicade at 17. Worked well for several years.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Ursodiol",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Ursodiol for PSC.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Prednisone",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Prednisone and azathioprine for autoimmune hepatitis.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Prednisone and azathioprine for autoimmune hepatitis.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Entyvio",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Entyvio for Crohn's since it's supposedly liver-safe.",
+        "canonical": "vedolizumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "pediatric GI"
+    ],
+    "referral_field": "extracted",
+    "age": 30,
+    "occupation": "graphic designer",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P036",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The patient is currently in a state of uncertainty regarding his treatment plan, stating 'Next month is decision time. Try new combo or switch biologics again. Running out of options either way.' and ends with unresolved fears about the future.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started on Stelara, which I hadn't tried before.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "NSAIDs",
+        "outcome": "ineffective",
+        "reason_stopped": "made everything worse",
+        "evidence": "Spent two years trying different NSAIDs, which probably made everything worse.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started on Stelara, which I hadn't tried before. Helped both conditions somewhat.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor wants to add methotrexate to Stelara.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 48,
+    "occupation": "owner of a small construction company",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P037",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes her history from diagnosis to current treatment and future plans, with no indication of the interview being cut off.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started Humira two years ago.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started mesalamine while breastfeeding. Limited options. Wasn't enough.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "effective",
+        "reason_stopped": "joint pain started",
+        "evidence": "Added azathioprine. Helped for about a year.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started Humira two years ago. Helps both conditions moderately. Maybe 60% improvement.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "OB",
+      "Primary",
+      "GI",
+      "Rheumatologist"
+    ],
+    "referral_field": "extracted",
+    "age": 34,
+    "occupation": "Freelance writing",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P038",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The patient describes an ongoing, unresolved struggle with multiple specialists, medication failures, and suicidal ideation, ending with 'Until parents gone. Then... we'll see.'",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started biologics immediately. Remicade for both conditions. Worked initially... Switched to Humira.",
+    "biologic_barrier": "doctor_choice",
+    "biologic_barrier_detail": "Kidney doctor reluctant. More arguing between specialists.",
+    "treatments": [
+      {
+        "raw_mention": "NSAIDs",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Destroyed my kidneys.",
+        "evidence": "Rheumatologist prescribed NSAIDs. Took them for three years. Destroyed my kidneys.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "stopped working",
+        "evidence": "Remicade for both conditions. Worked initially... Then Remicade stopped working.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Switched to Humira. Less effective. Maybe 40% improvement.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doc wants to try Stelara. Might help both conditions. Kidney doctor reluctant.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 37,
+    "occupation": "software architect",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P039",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes her history, current treatments, and future plans regarding Stelara, concluding with her current mindset and outlook.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Switched to Humira three years ago. Helps somewhat.",
+    "biologic_barrier": "cost",
+    "biologic_barrier_detail": "Can't afford that either. No good choices.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started mesalamine. Minimal help.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Weight gain horrible.",
+        "evidence": "Added prednisone for flares. Weight gain horrible. Went from size 6 to 14.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Hair fell out.",
+        "evidence": "Started methotrexate. Hair fell out.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Switched to Humira three years ago. Helps somewhat.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Looking at switching to Stelara. Might help both conditions.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "GI"
+    ],
+    "referral_field": "extracted",
+    "age": 41,
+    "occupation": "real estate agent",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P040",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes their history, current status, and future considerations including a potential clinical trial, concluding with a reflection on their ongoing struggle.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": null,
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": null,
+        "evidence": "Prednisone sent blood sugars through roof. Needed insulin.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "liver enzymes started climbing",
+        "evidence": "Azathioprine helped for about two years. Then liver enzymes started climbing. Had to stop.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "developed antibodies",
+        "evidence": "Then developed antibodies. Stopped working completely within weeks.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Currently on it but not as effective. Maybe 50% improvement.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "GI wants to add methotrexate. Worried about liver.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "New drug",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Next appointment discussing clinical trial. New drug.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 52,
+    "occupation": "accountant",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P041",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history from diagnosis to current status and future treatment plans, ending with a reflection on her current state.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Currently on Stelara for Crohn's.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started me immediately on prednisone and mesalamine.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started me immediately on prednisone and mesalamine.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "stopped working",
+        "evidence": "Finally went on Remicade. Worked pretty well for about four years. Got somewhat back on track career-wise. Then it stopped working.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Currently on Stelara for Crohn's. It's okay. Maybe 60% better.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "continuous birth control",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Taking continuous birth control",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "pain meds",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "pain meds when desperate.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor wants to try combination therapy next. Stelara plus methotrexate.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 35,
+    "occupation": "corporate finance",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P042",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive overview of his diagnosis, treatment history, current status, and future concerns, concluding with a reflection on his current life situation.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Finally started Humira. Helps both Crohn's and psoriatic arthritis. About 70% improvement.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started on mesalamine and short course prednisone. Helped initially but wasn't lasting solution.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started on mesalamine and short course prednisone. Helped initially but wasn't lasting solution.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "sulfasalazine",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Allergic reaction - hives everywhere.",
+        "evidence": "Tried adding sulfasalazine. Allergic reaction - hives everywhere.",
+        "canonical": "sulfasalazine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "The nausea was unbearable.",
+        "evidence": "Switched to methotrexate. The nausea was unbearable.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Finally started Humira. Helps both Crohn's and psoriatic arthritis. About 70% improvement.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 39,
+    "occupation": "Software developer",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P043",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of her diagnosis, treatments, and current life situation, concluding with her outlook on managing her condition.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started Remicade. Worked beautifully for five years... Tried Humira next. Moderate help.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Remicade",
+        "outcome": "ineffective",
+        "reason_stopped": "developed antibodies",
+        "evidence": "Started Remicade. Worked beautifully for five years... Then developed antibodies. Crashed hard.",
+        "canonical": "infliximab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Tried Humira next. Moderate help. Maybe 60%.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "effective",
+        "reason_stopped": null,
+        "evidence": "Added methotrexate. Hair thinned but improvement to maybe 75%. Manageable.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Synthroid",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "More medication. Synthroid daily.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "Stelara",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Looking at Stelara next. Humira losing effectiveness.",
+        "canonical": "ustekinumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 44,
+    "occupation": "Marketing director",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P044",
+    "journey_status": "complete",
+    "journey_evidence": "The patient describes their history, current treatments, and future plans for the next appointment, concluding with reflections on their long-term outlook.",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Doctor wants to try biologics but I'm terrified.",
+    "biologic_barrier": "patient_fear",
+    "biologic_barrier_detail": "Already immunocompromised enough with stress and lack of sleep. What if I get sick and miss more work? Plus, needles trigger anxiety.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine suppositories and oral",
+        "outcome": "ineffective",
+        "reason_stopped": "minimal help",
+        "evidence": "Started mesalamine suppositories and oral. Awkward and minimal help.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary_token"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "anxiety went crazy",
+        "evidence": "Added prednisone. Energy through roof but anxiety went crazy. Had panic attack during client presentation.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "azathioprine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Started azathioprine six months ago. Helps maybe 40%.",
+        "canonical": "azathioprine",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor wants to try biologics but I'm terrified.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [
+      "GI"
+    ],
+    "referral_field": "extracted",
+    "age": 27,
+    "occupation": "junior architect",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P045",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The patient ends the interview reflecting on her future and fears, trailing off with 'Trying to stay positive but it's hard...'",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Doctor mentioned biologics might be next step but insurance wants me to fail more medications first.",
+    "biologic_barrier": "insurance_access",
+    "biologic_barrier_detail": "insurance wants me to fail more medications first",
+    "treatments": [
+      {
+        "raw_mention": "budesonide",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started on budesonide and mesalamine. Some improvement but not much.",
+        "canonical": "budesonide",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": null,
+        "evidence": "Started on budesonide and mesalamine. Some improvement but not much.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor mentioned biologics might be next step",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "adverse_reaction",
+        "reason_stopped": null,
+        "evidence": "Currently trying methotrexate. The nausea is terrible.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "folic acid",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Taking folic acid helps a bit.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 33,
+    "occupation": "elementary school teacher",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P046",
+    "journey_status": "complete",
+    "journey_evidence": "The patient provides a comprehensive history of his diagnosis, treatment progression, current employment struggles, and financial situation, with no indication of being cut off.",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Currently on Humira.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "made blood sugar go haywire",
+        "evidence": "Prednisone made blood sugar go haywire.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "didn't touch it",
+        "evidence": "Mesalamine didn't touch it.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "Humira",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Currently on Humira. Maybe 50% improvement.",
+        "canonical": "adalimumab",
+        "drug_class": "biologic",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 49,
+    "occupation": "Construction foreman",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P047",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The narrative ends with the patient expressing significant distress about her job, marriage, and children, trailing off without a resolution to her treatment plan or next steps.",
+    "biologic_status": "not_on_biologic",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Started on prednisone and mesalamine. ... Trying methotrexate now.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "effective",
+        "reason_stopped": "gain 30 pounds in two months",
+        "evidence": "Prednisone helped but gain 30 pounds in two months.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "unknown",
+        "reason_stopped": null,
+        "evidence": "Started on prednisone and mesalamine.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "methotrexate",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Trying methotrexate now. Hair falling out. Nausea constant. But some improvement in symptoms.",
+        "canonical": "methotrexate",
+        "drug_class": "immunomodulator",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [
+      "GI"
+    ],
+    "referral_field": "extracted",
+    "age": 41,
+    "occupation": "office manager",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P048",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The patient ends the interview expressing significant distress and uncertainty about his future, housing, and financial situation: 'Then what? Apartment? Assisted living? I'm only 56...'",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "Doctor wants biologics after I heal from surgery.",
+    "biologic_barrier": null,
+    "biologic_barrier_detail": null,
+    "treatments": [
+      {
+        "raw_mention": "Mesalamine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Mesalamine and antibiotics for now.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "antibiotics",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Mesalamine and antibiotics for now.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      },
+      {
+        "raw_mention": "biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Doctor wants biologics after I heal from surgery.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 56,
+    "occupation": "run construction company",
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P049",
+    "journey_status": "truncated_churn",
+    "journey_evidence": "The transcript ends with the patient reflecting on her chronic condition and family dynamics, trailing off with 'Chronic...'",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "GI wants to be aggressive given my age and extent of disease. Mentioned biologics. But reading side effects online.",
+    "biologic_barrier": "patient_fear",
+    "biologic_barrier_detail": "Cancer risk? Serious infections? I'm 28. Whole life ahead.",
+    "treatments": [
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "Made me manic. Didn't sleep for four days.",
+        "evidence": "Started on prednisone in hospital. Made me manic. Didn't sleep for four days.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now on mesalamine. Too early to tell if working.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "biologics",
+        "outcome": "discussed_only",
+        "reason_stopped": null,
+        "evidence": "Mentioned biologics. But reading side effects online.",
+        "canonical": null,
+        "drug_class": null,
+        "matched_by": "unmatched"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 28,
+    "occupation": null,
+    "extraction_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "patient_id": "P050",
+    "journey_status": "complete",
+    "journey_evidence": "The patient concludes his narrative with a reflection on his current state and future outlook, ending with 'That's all I have left. Maybe.'",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "biologic_evidence": "GI wants to try biologics but lung doctor says too risky with COPD.",
+    "biologic_barrier": "doctor_choice",
+    "biologic_barrier_detail": "lung doctor says too risky with COPD. Might get infection that kills me.",
+    "treatments": [
+      {
+        "raw_mention": "mesalamine",
+        "outcome": "ineffective",
+        "reason_stopped": "Nothing",
+        "evidence": "Started treatment with mesalamine. Nothing.",
+        "canonical": "mesalamine",
+        "drug_class": "aminosalicylate",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "prednisone",
+        "outcome": "adverse_reaction",
+        "reason_stopped": "breathing got worse",
+        "evidence": "Tried prednisone but breathing got worse. Respiratory doctor said absolutely not.",
+        "canonical": "prednisone",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      },
+      {
+        "raw_mention": "budesonide",
+        "outcome": "ongoing",
+        "reason_stopped": null,
+        "evidence": "Now on budesonide. Helps a little. Maybe 20%.",
+        "canonical": "budesonide",
+        "drug_class": "corticosteroid",
+        "matched_by": "dictionary"
+      }
+    ],
+    "referral_steps": [],
+    "referral_field": "not_mentioned",
+    "age": 62,
+    "occupation": null,
+    "extraction_model": "gemini-3.1-flash-lite"
+  }
+]

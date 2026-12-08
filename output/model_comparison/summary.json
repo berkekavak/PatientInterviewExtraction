@@ -1,0 +1,187 @@
+[
+  {
+    "model": "gemini-3.5-flash",
+    "extracted": 50,
+    "failures": 0,
+    "seconds": 1779.2,
+    "golden_field_accuracy": {
+      "biologic_status": "10/10",
+      "biologic_status_field": "10/10",
+      "journey_status": "10/10",
+      "biologic_barrier": "10/10"
+    },
+    "golden_treatment_precision": 0.89,
+    "golden_treatment_recall": 1.0,
+    "full_distribution": {
+      "n": 50,
+      "on_biologic_pct": 74,
+      "truncated_churn": 3,
+      "barriers": {
+        "cost": 2,
+        "insurance_access": 4,
+        "doctor_choice": 3,
+        "patient_fear": 3
+      }
+    },
+    "disagreements": []
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "extracted": 50,
+    "failures": 0,
+    "seconds": 1136.6,
+    "golden_field_accuracy": {
+      "biologic_status": "9/10",
+      "biologic_status_field": "9/10",
+      "journey_status": "7/10",
+      "biologic_barrier": "9/10"
+    },
+    "golden_treatment_precision": 0.89,
+    "golden_treatment_recall": 1.0,
+    "full_distribution": {
+      "n": 50,
+      "on_biologic_pct": 74,
+      "truncated_churn": 32,
+      "barriers": {
+        "cost": 3,
+        "patient_fear": 5,
+        "insurance_access": 10,
+        "doctor_choice": 4
+      }
+    },
+    "disagreements": [
+      "P022  biologic_barrier         golden=None                   model=insurance_access",
+      "P025  journey_status           golden=complete               model=truncated_churn",
+      "P047  biologic_status          golden=unknown                model=not_on_biologic",
+      "P047  biologic_status_field    golden=truncated              model=extracted",
+      "P048  journey_status           golden=complete               model=truncated_churn",
+      "P039  journey_status           golden=complete               model=truncated_churn"
+    ]
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "extracted": 50,
+    "failures": 0,
+    "seconds": 94.3,
+    "golden_field_accuracy": {
+      "biologic_status": "9/10",
+      "biologic_status_field": "9/10",
+      "journey_status": "9/10",
+      "biologic_barrier": "7/10"
+    },
+    "golden_treatment_precision": 0.89,
+    "golden_treatment_recall": 1.0,
+    "full_distribution": {
+      "n": 50,
+      "on_biologic_pct": 74,
+      "truncated_churn": 9,
+      "barriers": {
+        "insurance_access": 7,
+        "cost": 2,
+        "patient_fear": 5,
+        "doctor_choice": 3,
+        "other": 1
+      }
+    },
+    "disagreements": [
+      "P001  biologic_barrier         golden=None                   model=insurance_access",
+      "P047  biologic_status          golden=unknown                model=not_on_biologic",
+      "P047  biologic_status_field    golden=truncated              model=extracted",
+      "P048  journey_status           golden=complete               model=truncated_churn",
+      "P048  biologic_barrier         golden=doctor_choice          model=None",
+      "P039  biologic_barrier         golden=None                   model=cost"
+    ]
+  },
+  {
+    "model": "gemini-2.5-flash-lite",
+    "extracted": 46,
+    "failures": 4,
+    "seconds": 430.6,
+    "golden_field_accuracy": {
+      "biologic_status": "9/10",
+      "biologic_status_field": "9/10",
+      "journey_status": "4/10",
+      "biologic_barrier": "3/10"
+    },
+    "golden_treatment_precision": 0.97,
+    "golden_treatment_recall": 1.0,
+    "full_distribution": {
+      "n": 46,
+      "on_biologic_pct": 72,
+      "truncated_churn": 17,
+      "barriers": {
+        "insurance_access": 16,
+        "cost": 8,
+        "other": 7,
+        "patient_fear": 6,
+        "doctor_choice": 4
+      }
+    },
+    "disagreements": [
+      "P001  biologic_barrier         golden=None                   model=insurance_access",
+      "P022  biologic_barrier         golden=None                   model=insurance_access",
+      "P025  journey_status           golden=complete               model=truncated_churn",
+      "P025  biologic_barrier         golden=None                   model=patient_fear",
+      "P031  biologic_barrier         golden=None                   model=cost",
+      "P047  biologic_status          golden=unknown                model=not_on_biologic",
+      "P047  biologic_status_field    golden=truncated              model=extracted",
+      "P047  journey_status           golden=truncated_churn        model=complete",
+      "P047  biologic_barrier         golden=None                   model=other",
+      "P048  journey_status           golden=complete               model=truncated_churn",
+      "P048  biologic_barrier         golden=doctor_choice          model=insurance_access",
+      "P039  journey_status           golden=complete               model=truncated_churn",
+      "P039  biologic_barrier         golden=None                   model=cost",
+      "P045  journey_status           golden=truncated_churn        model=complete",
+      "P049  journey_status           golden=truncated_churn        model=complete"
+    ]
+  },
+  {
+    "model": "qwen2.5-7b",
+    "extracted": 50,
+    "failures": 0,
+    "seconds": 23.2,
+    "golden_field_accuracy": {
+      "biologic_status": "6/10",
+      "biologic_status_field": "0/10",
+      "journey_status": "6/10",
+      "biologic_barrier": "6/10"
+    },
+    "golden_treatment_precision": 0.96,
+    "golden_treatment_recall": 0.84,
+    "full_distribution": {
+      "n": 50,
+      "on_biologic_pct": 56,
+      "truncated_churn": 10,
+      "barriers": {
+        "insurance_access": 12,
+        "cost": 4,
+        "doctor_choice": 1,
+        "patient_fear": 3
+      }
+    },
+    "disagreements": [
+      "P001  biologic_status_field    golden=extracted              model=truncated",
+      "P001  biologic_barrier         golden=None                   model=insurance_access",
+      "P022  biologic_status_field    golden=extracted              model=truncated",
+      "P025  biologic_status_field    golden=extracted              model=truncated",
+      "P031  biologic_status_field    golden=extracted              model=not_mentioned",
+      "P047  biologic_status          golden=unknown                model=not_on_biologic",
+      "P047  biologic_status_field    golden=truncated              model=not_mentioned",
+      "P047  journey_status           golden=truncated_churn        model=complete",
+      "P048  biologic_status          golden=discussed_not_started  model=unknown",
+      "P048  biologic_status_field    golden=extracted              model=truncated",
+      "P048  journey_status           golden=complete               model=truncated_churn",
+      "P048  biologic_barrier         golden=doctor_choice          model=None",
+      "P039  biologic_status_field    golden=extracted              model=truncated",
+      "P045  biologic_status          golden=discussed_not_started  model=not_on_biologic",
+      "P045  biologic_status_field    golden=extracted              model=truncated",
+      "P045  journey_status           golden=truncated_churn        model=complete",
+      "P049  biologic_status          golden=discussed_not_started  model=unknown",
+      "P049  biologic_status_field    golden=extracted              model=truncated",
+      "P049  biologic_barrier         golden=patient_fear           model=None",
+      "P050  biologic_status_field    golden=extracted              model=not_mentioned",
+      "P050  journey_status           golden=complete               model=truncated_churn",
+      "P050  biologic_barrier         golden=doctor_choice          model=patient_fear"
+    ]
+  }
+]

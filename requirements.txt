@@ -1,0 +1,7 @@
+pydantic
+litellm
+python-dotenv
+pytest
+ipykernel
+matplotlib
+pandas

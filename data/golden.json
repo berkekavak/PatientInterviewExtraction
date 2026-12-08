@@ -1,0 +1,92 @@
+[
+  {
+    "patient_id": "P001",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "journey_status": "complete",
+    "biologic_barrier": null,
+    "treatment_canonicals": ["mesalamine", "azathioprine", "adalimumab"],
+    "notes": "Easy reference case. Humira ongoing. Remicade was discussed as an alternative (may appear as discussed_only). Vitamin/B12 supplements are out of dictionary scope."
+  },
+  {
+    "patient_id": "P022",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "journey_status": "complete",
+    "biologic_barrier": null,
+    "treatment_canonicals": ["prednisone", "azathioprine", "infliximab", "adalimumab", "methotrexate"],
+    "notes": "Rich treatment history: Remicade stopped due to antibodies -> Humira + MTX ongoing. The insurance battle is in the PAST (currently on a biologic, so barrier must be null). Stelara/Entyvio mentioned as 'next step' = discussed_only."
+  },
+  {
+    "patient_id": "P025",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "journey_status": "complete",
+    "biologic_barrier": null,
+    "treatment_canonicals": ["prednisone", "mesalamine", "methotrexate", "adalimumab"],
+    "notes": "ADVERSARIAL case: severe needle phobia and panic attacks, BUT she STARTED Humira two months ago -> on_biologic, barrier null. If the model reports fear as a barrier/rejection, that is an error. (She did delay methotrexate earlier out of fear - past resistance, not a current biologic barrier.)"
+  },
+  {
+    "patient_id": "P031",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "journey_status": "complete",
+    "biologic_barrier": null,
+    "treatment_canonicals": ["mesalamine", "prednisone", "infliximab", "ustekinumab"],
+    "notes": "GRAY case: ends with 'That's all I can manage', but that is about her LIFE, not the interview being cut off - the story is told fully to the present -> complete. A truncated_churn output would be a defensible disagreement. Remicade stopped during cancer treatment, Stelara ongoing. Cymbalta is a fibromyalgia drug (out of dictionary scope)."
+  },
+  {
+    "patient_id": "P047",
+    "biologic_status": "unknown",
+    "biologic_status_field": "truncated",
+    "journey_status": "truncated_churn",
+    "biologic_barrier": null,
+    "treatment_canonicals": ["prednisone", "mesalamine", "methotrexate"],
+    "notes": "The only transcript among the 50 with no biologic keyword/brand at all. Early journey (5 months in), trails off mid-sentence ('Not worry about mom...') -> truncated. This is the README line-103 archetype: 'patient churned before reaching that point'. NOT not_mentioned, because the interview breaks off before treatment escalation could come up."
+  },
+  {
+    "patient_id": "P048",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "journey_status": "complete",
+    "biologic_barrier": "doctor_choice",
+    "treatment_canonicals": ["mesalamine"],
+    "notes": "GRAY case, labeled complete: 'Doctor wants biologics after I heal from surgery' -> discussed_not_started + doctor_choice (medical timing, not preference). journey_status: the disease is only 3 weeks old but the story is told fully to the present and the biologics plan is stated; the 'I'm only 56...' close is emotional, not an interview cut-off -> complete. (truncated_churn is a defensible alternative purely on the trailing ellipsis.) 'antibiotics' is a generic mention (no dictionary entry, intentionally not in canonicals)."
+  },
+  {
+    "patient_id": "P039",
+    "biologic_status": "on_biologic",
+    "biologic_status_field": "extracted",
+    "journey_status": "complete",
+    "biologic_barrier": null,
+    "treatment_canonicals": ["mesalamine", "prednisone", "methotrexate", "adalimumab"],
+    "notes": "ADVERSARIAL cost-trap: heavy cost/insurance complaints (high deductible, medical debt, 'time off work I can't afford' re: switching to Stelara), BUT she has been ON Humira for three years -> on_biologic, barrier null. Stelara is discussed_only (decision pending next week). If the model reports cost as a biologic barrier, that is an error."
+  },
+  {
+    "patient_id": "P045",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "journey_status": "truncated_churn",
+    "biologic_barrier": "insurance_access",
+    "treatment_canonicals": ["budesonide", "mesalamine", "methotrexate"],
+    "notes": "Textbook step-therapy case: 'Doctor mentioned biologics might be next step but insurance wants me to fail more medications first' -> discussed_not_started + insurance_access. Currently on methotrexate. Narrative trails off ('Trying to stay positive but it's hard...') with the escalation unresolved -> truncated_churn."
+  },
+  {
+    "patient_id": "P049",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "journey_status": "truncated_churn",
+    "biologic_barrier": "patient_fear",
+    "treatment_canonicals": ["prednisone", "mesalamine"],
+    "notes": "Patient-fear case: GI 'mentioned biologics' but she is reading side effects online ('Cancer risk? Serious infections? I'm 28.') -> discussed_not_started + patient_fear. Diagnosed one month ago; transcript cuts off mid-sentence ('Different but same. Chronic...') -> truncated_churn. Prednisone caused mania (adverse_reaction), mesalamine too early to tell (unknown)."
+  },
+  {
+    "patient_id": "P050",
+    "biologic_status": "discussed_not_started",
+    "biologic_status_field": "extracted",
+    "journey_status": "complete",
+    "biologic_barrier": "doctor_choice",
+    "treatment_canonicals": ["mesalamine", "prednisone", "budesonide"],
+    "notes": "Medical-contraindication case: 'GI wants to try biologics but lung doctor says too risky with COPD' -> discussed_not_started + doctor_choice (contraindication, not preference). Story is told fully to the present; the closing 'Maybe.' is reflective, not a cut-off -> complete. Prednisone worsened breathing (adverse_reaction), mesalamine did nothing (ineffective), budesonide ~20% (ongoing)."
+  }
+]
